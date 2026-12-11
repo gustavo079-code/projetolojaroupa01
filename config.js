@@ -5,7 +5,7 @@
 // ════════════════════════════════════════════════════════════
 window.LOJA_CONFIG = {
   // Supabase: Project Settings > API
-  supabaseUrl: "https://supabase.co",
+  supabaseUrl: "https://yupbmifspltdypkbqmwz.supabase.co",
   supabaseAnonKey: "sb_publishable_tSHqKoLfeAK_pwJOzgYUcQ_rl0cCCS4",
 
   // Pix da loja (a chave Pix aparece para o cliente, como em qualquer cobrança Pix)
